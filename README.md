@@ -75,7 +75,7 @@ Smart-Duplicate-File-Finder/
 └── README.md
 ```
 
-## 🔄 How It Works
+## 🔄 How It actually Works
 
 ```text
 Select Folder
